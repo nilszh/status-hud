@@ -1,5 +1,7 @@
 # Status HUD – see and control the criminal profile and the relationship
 
+[![release](https://img.shields.io/github/v/release/nilszh/status-hud?label=release&color=555)](https://github.com/nilszh/status-hud/releases/latest) ![GTA VI](https://img.shields.io/badge/GTA%20VI-1.0.2.1-e5243b) [![built for VISE](https://img.shields.io/badge/built%20for-VISE-1f6feb)](https://github.com/letilav0/VISE) ![Luau](https://img.shields.io/badge/Luau-script%20%2B%20lib-555) ![controller + keyboard](https://img.shields.io/badge/controller%20%2B%20keyboard-yes-555) [![license](https://img.shields.io/github/license/nilszh/status-hud?color=555)](https://github.com/nilszh/status-hud/blob/main/LICENSE)
+
 A VISE Luau script for VODKA. It shows two scores the game hides, the criminal profile of Jason and Lucia and their
 relationship, as small meters on your screen. A menu lets you change both and lock them.
 
